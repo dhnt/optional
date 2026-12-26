@@ -18,4 +18,5 @@ GOWORK=off go build ./...
 GOWORK=off go test .
 ```
 
-Changes are pinned by commit SHA in `bashy`'s `optional` submodule.
+The stock `bashy` binary links and runs these tools directly; there is no
+submodule pin to bump in `bashy`.

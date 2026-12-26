@@ -1,5 +1,8 @@
 # optional
 
+You do not need this repository to use these tools: run `bashy NAME` directly
+(see [bashy installation](https://github.com/qiangli/bashy#install)).
+
 Standalone source wrappers for the 98 optional CLI tools and utilities used by
 [bashy](https://github.com/qiangli/bashy).
 
@@ -33,7 +36,7 @@ GOWORK=off go test .
 
 1. Edit `<tool>/main.go` or `<tool>/<tool>.bsh` and update its tests.
 2. Run `GOWORK=off go build ./<tool>` and `GOWORK=off go test ./<tool> .`.
-3. Commit and push to `main`, then bump the `optional` submodule pin in `bashy`.
+3. Commit and push to `main`.
 
 ## License
 
